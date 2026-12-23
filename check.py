@@ -40,7 +40,7 @@ def main():
         rows = [[int(x) for x in line.split()] for line in text.splitlines() if line.strip() and line[0] != "#"]
         if (len(rows), len(rows[0])) != (k, n):
             sys.exit(f"{k}x{n}: wrong size")
-        published = [row[c] for c in ("Li_Ganesh_2611.06003v1", "Ferudun_Zenodo_25110283") if row[c]]
+        published = [row[c] for c in ("Li_Ganesh_2611.06003v1", "Ferudun_v1.2_eulersolve") if row[c]]
         best = min(published, key=value)
         got, claimed, old = imbalance(rows), value(row["here"]), value(best)
         if got != claimed or not got < old:

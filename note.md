@@ -6,7 +6,7 @@ BIOS × Delirium Research Lab, December 2026
 
 **Theorem 1 (computer-assisted).** I_min(2, 14) = 268, I_min(2, 15) = 344⅔, I_min(2, 16) = 422, I_min(3, 10) = 80, I_min(3, 11) = 114, I_min(4, 9) = 53⅓.
 
-**Theorem 2.** For the 20 sizes marked "new" in `results.csv`, I_min(k, n) is at most the value given there, which is lower than every published value we know. The rectangles are in `rectangles/`.
+**Theorem 2.** For the 19 sizes marked "new" in `results.csv`, I_min(k, n) is at most the value given there, which is lower than every published value we know. The rectangles are in `rectangles/`.
 
 Theorem 2 is checked by `check.py`. The upper bounds in Theorem 1 are attained by published rectangles. The rest of this page explains the lower bounds.
 
@@ -39,4 +39,4 @@ For 2 × 9, 2 × 12, 2 × 14, 3 × 8, 3 × 9, 3 × 10, 4 × 8, 4 × 9 and 5 × 8
 
 **6. How far to trust it.** The program agrees with plain enumeration of all rectangles for 11 sizes with n ≤ 7, and with the known minima for 2 × 8 to 2 × 13, 3 × 8, 3 × 9, 4 × 8, 5 × 8 and 6 × 8. For 2 × 14, 2 × 15, 3 × 10 the solver of Li and Ganesh reaches the same conclusion. The proof is not formalised and leaves no certificate that a smaller checker could read.
 
-**Not claimed.** The values in Theorem 2 need not be optimal. Better rectangles with 13 columns and 4 to 11 rows were first published by A. Ferudun ([Zenodo 25110283](https://doi.org/10.5281/zenodo.25110283), 11 December 2026). We looked for earlier results on 22 December 2026 in arXiv, Zenodo, GitHub and the web and found none for the sizes claimed here.
+**Not claimed.** The values in Theorem 2 need not be optimal. Better rectangles with 13 columns and 4 to 12 rows were first published by A. Ferudun ([version 1.2](https://eulersolve.org/papers/latin-rectangles-13/), 15 December 2026, on the author's site only; [Zenodo 25110283](https://doi.org/10.5281/zenodo.25110283) holds the older version 1.0). We looked for earlier results in arXiv, Zenodo, GitHub and the web on 22 December 2026, and again on 23 December, when we recomputed every rectangle of version 1.2 from the definition; 12 × 13 was his, and our claim for that size was withdrawn. For the 19 sizes claimed here we found nothing earlier.

@@ -1,4 +1,4 @@
-k,n,Li_Ganesh_2611.06003v1,Ferudun_Zenodo_25110283,here,status
+k,n,Li_Ganesh_2611.06003v1,Ferudun_v1.2_eulersolve,here,status
 4,9,53.3,,53.3,equal
 5,9,48.6,,48.6,equal
 6,9,40.0,,40.0,equal
@@ -37,4 +37,4 @@ k,n,Li_Ganesh_2611.06003v1,Ferudun_Zenodo_25110283,here,status
 9,13,152.0,114.0,134.0,worse
 10,13,154.6,132.6,130.0,new
 11,13,168.0,119.3,131.3,worse
-12,13,166.0,,152.0,new
+12,13,166.0,122.0,152.0,worse

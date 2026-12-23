@@ -25,9 +25,9 @@ Rectangles with these values are in the paper or in its references. The lower bo
 
 ## Better rectangles
 
-We searched the 39 sizes with 9 ≤ n ≤ 13 and k ≥ 3, except 3 × 9, which the paper settles. For 20 sizes the imbalance is lower than every published value we know. For 16 sizes we found the best published value again. For 8 × 13, 9 × 13, 11 × 13 our search stayed behind the rectangles of Ferudun.
+We searched the 39 sizes with 9 ≤ n ≤ 13 and k ≥ 3, except 3 × 9, which the paper settles. For 19 sizes the imbalance is lower than every published value we know, on average 11.8 % lower. For 16 sizes we found the best published value again. For 8 × 13, 9 × 13, 11 × 13 and 12 × 13 our search stayed behind the rectangles of Ferudun.
 
-| size | Li and Ganesh | Ferudun | here |
+| size | Li and Ganesh | Ferudun v1.2 | here |
 |---|---|---|---|
 | 7 × 9 | 43.3 | – | **40.6** |
 | 8 × 9 | 42.6 | – | **42.0** |
@@ -48,7 +48,6 @@ We searched the 39 sizes with 9 ≤ n ≤ 13 and k ≥ 3, except 3 × 9, which t
 | 10 × 12 | 124.0 | – | **94.6** |
 | 11 × 12 | 136.6 | – | **113.3** |
 | 10 × 13 | 154.6 | 132.6 | **130.0** |
-| 12 × 13 | 166.0 | – | **152.0** |
 
 A size in this table is an upper bound only. We do not claim that it is optimal. The full comparison is in `results.csv`.
 
@@ -70,7 +69,7 @@ proves the value for 3 × 10: no rectangle has 3I < 240. With 242 instead of 240
 ## Related work
 
 - Z. Li and V. Ganesh, local search improving 33 upper bounds, 24 October 2026: [Zenodo 23624438](https://doi.org/10.5281/zenodo.23624438). These are the values of Table 1 of the paper and the baseline of the column *Li and Ganesh* above; we re-checked every size against this record, and none of our rectangles is worse than theirs.
-- A. Ferudun, better rectangles with 13 columns and 4 to 11 rows, 11 December 2026: [Zenodo 25110283](https://doi.org/10.5281/zenodo.25110283). For 4, 5 and 6 rows we reached the same values.
+- A. Ferudun, better rectangles with 13 columns, [version 1.2 of 15 December 2026](https://eulersolve.org/papers/latin-rectangles-13/), which covers 4 to 12 rows and is on the author's site only; [Zenodo 25110283](https://doi.org/10.5281/zenodo.25110283) is the older version 1.0. We recomputed all nine of his rectangles from the definition: for 4, 5, 6 and 7 rows we reached the same values, for 10 rows ours is lower, for 8, 9, 11 and 12 rows his is lower.
 - W. Mitchell, all eight-column minima and the two-row limit: [Zenodo 25520640](https://doi.org/10.5281/zenodo.25520640).
 - H. Ma and W. Zhang, how many rows a perfectly balanced rectangle needs: [Zenodo 24637833](https://doi.org/10.5281/zenodo.24637833).
 - T. Valiyaparampil ([project-lemma](https://github.com/troytsv/project-lemma)) and M. Reaton ([lean-proofs](https://github.com/michaelreaton/lean-proofs/tree/main/latin-imbalance)), the growth of the minimum for a fixed number of rows.
