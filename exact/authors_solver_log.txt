@@ -1,0 +1,6 @@
+3x9 below 168: parts NONE=24 FOUND=0 nodes=5475343318 wall=10s
+2x13 below 656: parts NONE=24 FOUND=0 nodes=5591404796 wall=13s
+2x14 below 804: parts NONE=24 FOUND=0 nodes=72550556076 wall=172s
+3x10 below 240: parts NONE=24 FOUND=0 nodes=434058707085 wall=683s
+2x15 below 1034: parts NONE=24 FOUND=0 nodes=1098525065866 wall=2674s
+4x9 resumed

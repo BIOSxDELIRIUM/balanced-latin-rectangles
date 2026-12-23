@@ -1,0 +1,14 @@
+name: verify
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python3 check.py
+      - name: exact minima that take seconds
+        run: |
+          for t in "2 14 804" "3 10 240"; do set -- $t; cc -O3 -march=native -DK=$1 -DN=$2 -o ex exact/exact.c -lpthread; ./ex $3 4 | tee out.txt; grep -q PROVED out.txt; done
+          cc -O3 -march=native -DK=3 -DN=10 -o ex exact/exact.c -lpthread; ./ex 242 4 | tee out.txt; ! grep -q PROVED out.txt

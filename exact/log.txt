@@ -1,0 +1,11 @@
+3x9 beta=168 places=72 nodes=2923880 time=0.1s threads=24: PROVED: no rectangle with 3I < beta
+4x8 beta=96 places=336 nodes=3818209 time=0.2s threads=24: PROVED: no rectangle with 3I < beta
+5x8 beta=90 places=1680 nodes=61349840 time=5.8s threads=24: PROVED: no rectangle with 3I < beta
+2x13 beta=656 places=13 nodes=23513479 time=0.5s threads=24: PROVED: no rectangle with 3I < beta
+2x14 beta=804 places=14 nodes=153204829 time=3.2s threads=24: PROVED: no rectangle with 3I < beta
+2x15 beta=1034 places=15 nodes=2109463716 time=45.6s threads=24: PROVED: no rectangle with 3I < beta
+3x10 beta=240 places=90 nodes=90703583 time=3.4s threads=24: PROVED: no rectangle with 3I < beta
+4x9 beta=160 places=504 nodes=487529087 time=31.2s threads=24: PROVED: no rectangle with 3I < beta
+3x11 beta=342 places=110 nodes=4517418240 time=176.7s threads=24: PROVED: no rectangle with 3I < beta
+2x16 beta=1266 places=16 nodes=19932755552 time=445.5s threads=24: PROVED: no rectangle with 3I < beta
+ten done
