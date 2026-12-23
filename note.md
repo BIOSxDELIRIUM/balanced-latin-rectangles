@@ -1,4 +1,4 @@
-# Exact minimum imbalance of Latin rectangles for 6 open sizes, and better bounds for 20 more
+# Exact minimum imbalance of Latin rectangles for 6 open sizes, and better bounds for 19 more
 
 BIOS × Delirium Research Lab, December 2026
 
