@@ -69,6 +69,7 @@ proves the value for 3 × 10: no rectangle has 3I < 240. With 242 instead of 240
 
 ## Related work
 
+- Z. Li and V. Ganesh, local search improving 33 upper bounds, 24 October 2026: [Zenodo 23624438](https://doi.org/10.5281/zenodo.23624438). These are the values of Table 1 of the paper and the baseline of the column *Li and Ganesh* above; we re-checked every size against this record, and none of our rectangles is worse than theirs.
 - A. Ferudun, better rectangles with 13 columns and 4 to 11 rows, 11 December 2026: [Zenodo 25110283](https://doi.org/10.5281/zenodo.25110283). For 4, 5 and 6 rows we reached the same values.
 - W. Mitchell, all eight-column minima and the two-row limit: [Zenodo 25520640](https://doi.org/10.5281/zenodo.25520640).
 - H. Ma and W. Zhang, how many rows a perfectly balanced rectangle needs: [Zenodo 24637833](https://doi.org/10.5281/zenodo.24637833).
