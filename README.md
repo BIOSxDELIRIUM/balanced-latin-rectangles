@@ -66,6 +66,8 @@ cc -O3 -march=native -DK=3 -DN=10 -o exact_3_10 exact/exact.c -lpthread
 
 proves the value for 3 × 10: no rectangle has 3I < 240. With 242 instead of 240 the program finds one. The method is described at the top of `exact/exact.c`. The program agrees with plain enumeration for 11 small sizes and with known optima for 2 × 8 to 2 × 13, 3 × 8, 3 × 9, 4 × 8, 5 × 8 and 6 × 8. The logs are `exact/log.txt` and `exact/authors_solver_log.txt`.
 
+To repeat the check with the authors' solver, take `code/bnb.c` from [their repository](https://github.com/BrianLi009/Balanced-Latin-Rectangles) (MIT licence) and apply our four added lines, `patch -p1 < exact/bnb_split.patch`. Then `./bnb 2 14 804 SECONDS 24 ID` searches part ID of 24, for ID from 0 to 23; "none below" in all 24 parts means that no rectangle has 3I < 804.
+
 ## Related work
 
 - Z. Li and V. Ganesh, local search improving 33 upper bounds, 24 October 2026: [Zenodo 23624438](https://doi.org/10.5281/zenodo.23624438). These are the values of Table 1 of the paper and the baseline of the column *Li and Ganesh* above; we re-checked every size against this record, and none of our rectangles is worse than theirs.
